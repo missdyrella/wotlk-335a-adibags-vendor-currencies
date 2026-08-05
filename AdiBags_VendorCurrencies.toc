@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: AdiBags - Vendor Currencies Widget
+## Notes: Adds a clean list of WotLK currencies to the bottom bar of AdiBags.
+## Author: Dyrella
+## Version: 1.0
+## Dependencies: AdiBags
+
+AdiBags_VendorCurrencies.lua

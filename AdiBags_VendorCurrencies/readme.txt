@@ -1,7 +1,7 @@
 AdiBags - Vendor Currencies Widget (WotLK 3.3.5a)
 Author: Dyrella
 Version: 1.0
-Repository: https://github.com/missdyrella/wotlk-335a-adibags_vendorcurrencies
+Repository: https://github.com/missdyrella/wotlk-335a-adibags-vendor-currencies
 
 Description
 -----------
@@ -32,7 +32,3 @@ Installation
 2. Make sure AdiBags and AdiBags - Vendor Currencies Widget are enabled on the
    character select screen.
 3. Open your bags in-game to view the currency bar along the bottom row.
-
-Changelog
----------
-v1.0 - Initial release with dynamic Currency tab scanning for WotLK 3.3.5a.
